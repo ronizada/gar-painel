@@ -2,9 +2,12 @@
   <img src="assets/og_painel_gar.png" alt="Painel Tático G.A.R · 1º BPM" width="100%" />
 </p>
 
-# Painel Tático Web — G.A.R · 1º BPM
+# Painel Tático Web — G.A.R · 1º BPM (GTA V RP)
 
-Interface web operacional e analítica (**React + TypeScript + Tailwind v4 + FastAPI**) construída para o acompanhamento de efetivo, produtividade, boletins de apreensão e emissão de relatórios oficiais em **PDF A4 vetorial** do **Grupamento de Apoio Rápido (1º BPM)**.
+Interface web operacional e analítica (**React + TypeScript + Tailwind v4 + FastAPI**) criada para o desenvolvimento e organização de **Roleplay (GTA RP) no GTA V**, voltada ao acompanhamento de efetivo, produtividade, boletins de apreensão e emissão de relatórios em **PDF A4 vetorial** de uma corporação policial fictícia (**Grupamento de Apoio Rápido — 1º BPM**).
+
+> [!NOTE]
+> Projeto desenvolvido exclusivamente para fins de **Roleplay (GTA RP / GTA V)** e organização de comunidades no Discord, sem qualquer vínculo com instituições policiais reais.
 
 > [!IMPORTANT]
 > **Dependência obrigatória do Bot Discord (`gar-bot`):**
