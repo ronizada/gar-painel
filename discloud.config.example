@@ -1,0 +1,9 @@
+# Renomeie para discloud.config antes de subir na Discloud
+ID=seu-subdominio
+NAME=Painel-GAR
+TYPE=site
+MAIN=web_server.py
+RAM=512
+AUTORESTART=true
+VLAN=true
+VERSION=latest

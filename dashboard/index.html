@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>G.A.R · 1º BPM — Painel Tático</title>
+    <meta
+      name="description"
+      content="Painel tático oficial da G.A.R (1º BPM): efetivo, produtividade, boletins de apreensão e relatórios operacionais em PDF sincronizados com o Discord."
+    />
+    <meta name="theme-color" content="#d4d8de" />
+
+    <!-- Open Graph / Discord / WhatsApp Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="G.A.R · 1º BPM" />
+    <meta property="og:url" content="https://seu-painel.discloud.dev/" />
+    <meta property="og:title" content="Painel Tático G.A.R · 1º BPM" />
+    <meta
+      property="og:description"
+      content="Efetivo, hierarquia, boletins de apreensão e relatórios oficiais em PDF sincronizados em tempo real com o Discord."
+    />
+    <meta property="og:image" content="https://seu-painel.discloud.dev/assets/og_painel_gar.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="840" />
+
+    <!-- Twitter / Discord Large Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Painel Tático G.A.R · 1º BPM" />
+    <meta
+      name="twitter:description"
+      content="Efetivo, hierarquia, boletins de apreensão e relatórios oficiais em PDF sincronizados em tempo real."
+    />
+    <meta name="twitter:image" content="https://seu-painel.discloud.dev/assets/og_painel_gar.png" />
+
+    <link rel="icon" type="image/png" href="/assets/brasao_circular_gar.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("gar-theme");
+          var theme = stored === "light" || stored === "dark" ? stored : "dark";
+          var root = document.documentElement;
+          root.classList.remove("dark", "light");
+          root.classList.add(theme);
+          root.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
